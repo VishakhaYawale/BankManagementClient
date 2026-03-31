@@ -1,0 +1,47 @@
+.private-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #f8fafc;
+  overflow: hidden;
+}
+
+.layout-body {
+  display: flex;
+  flex: 1;
+  overflow: hidden; /* Prevents whole page scroll, only main content scrolls */
+}
+
+.sidebar-wrapper {
+  width: 260px;
+  flex-shrink: 0;
+  border-right: 1px solid #e2e8f0;
+}
+
+.main-content {
+  flex: 1;
+  overflow-y: auto;
+  position: relative;
+  -webkit-overflow-scrolling: touch;
+}
+
+.content-inner {
+  padding: 32px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Fix mobile top gap and layout */
+@media (max-width: 768px) {
+  .sidebar-wrapper {
+    display: none;
+  }
+  
+  .main-content {
+    padding-bottom: 100px; /* Space for the floating mobile nav */
+  }
+
+  .content-inner {
+    padding: 20px 16px;
+  }
+}

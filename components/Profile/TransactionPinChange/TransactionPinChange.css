@@ -1,0 +1,91 @@
+.pin-wrapper {
+    padding: 10px;
+}
+
+.pin-icon-header {
+    width: 60px;
+    height: 60px;
+    background: #e8f0fe;
+    color: #1a73e8;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+/* Input Styling */
+.pin-input-group {
+    border: 2px solid #f1f3f4;
+    border-radius: 12px;
+    background: #f8f9fa;
+    transition: all 0.2s ease;
+}
+
+.pin-input-group:focus-within {
+    border-color: #1a73e8;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(26, 115, 232, 0.1);
+}
+
+.pin-input-group .input-group-text {
+    background: transparent;
+    border: none;
+    padding-left: 15px;
+    color: #5f6368;
+}
+
+.pin-input-group .form-control {
+    background: transparent;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    letter-spacing: 2px; /* Makes PIN dots look better */
+}
+
+.pin-input-group .form-control:focus {
+    box-shadow: none;
+}
+
+.pin-input-group .btn-link {
+    text-decoration: none;
+    border: none;
+}
+
+/* Divider */
+.pin-divider {
+    text-align: center;
+    border-bottom: 1px solid #eee;
+    line-height: 0.1em;
+    margin: 30px 0 20px;
+}
+
+.pin-divider span {
+    background: #fff;
+    padding: 0 10px;
+    font-size: 11px;
+    font-weight: 800;
+    color: #9aa0a6;
+    letter-spacing: 1px;
+}
+
+/* Button */
+.pin-submit-btn {
+    background: #1a73e8;
+    border: none;
+    padding: 14px;
+    border-radius: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+.pin-submit-btn:hover:not(:disabled) {
+    background: #1557b0;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(26, 115, 232, 0.3);
+}
+
+.alert {
+    border-radius: 10px;
+}

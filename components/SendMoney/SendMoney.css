@@ -1,0 +1,144 @@
+/* Page Layout */
+.send-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 80px); /* Adjust based on navbar height */
+  background-color: #f8fafc;
+  padding: 20px;
+}
+
+/* Card Styling */
+.send-card {
+  width: 100%;
+  max-width: 480px;
+  border: none !important;
+  border-radius: 24px !important;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.04) !important;
+  background: #ffffff;
+  overflow: hidden;
+  animation: slideUp 0.5s ease-out;
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Header Section */
+.send-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.icon-circle {
+  width: 70px;
+  height: 70px;
+  background: #eef4ff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+}
+
+.send-icon {
+  font-size: 28px;
+  color: #1a73e8;
+}
+
+.send-header h3 {
+  font-weight: 800;
+  color: #1e293b;
+  letter-spacing: -0.5px;
+}
+
+.send-header p {
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+/* Form Elements */
+.custom-label {
+  font-weight: 600;
+  color: #475569;
+  font-size: 0.85rem;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-icon {
+  position: absolute;
+  left: 16px;
+  color: #94a3b8;
+  font-size: 1.1rem;
+  z-index: 10;
+}
+
+.amount-symbol {
+  font-weight: bold;
+  color: #1e293b;
+}
+
+.custom-input {
+  padding: 12px 16px 12px 45px !important;
+  border-radius: 12px !important;
+  border: 2px solid #f1f5f9 !important;
+  background-color: #f8fafc !important;
+  font-weight: 500 !important;
+  transition: all 0.3s ease !important;
+}
+
+.custom-input:focus {
+  background-color: #ffffff !important;
+  border-color: #1a73e8 !important;
+  box-shadow: 0 0 0 4px rgba(26, 115, 232, 0.1) !important;
+  outline: none;
+}
+
+/* Button Styling */
+.send-btn {
+  width: 100%;
+  padding: 14px !important;
+  font-size: 1rem !important;
+  font-weight: 700 !important;
+  border: none !important;
+  border-radius: 14px !important;
+  background: linear-gradient(135deg, #1a73e8 0%, #0d47a1 100%) !important;
+  box-shadow: 0 10px 20px rgba(26, 115, 232, 0.2) !important;
+  margin-top: 10px;
+  transition: all 0.3s ease !important;
+}
+
+.send-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 25px rgba(26, 115, 232, 0.3) !important;
+}
+
+.send-btn:active {
+  transform: translateY(0);
+}
+
+/* Success/Error Alerts */
+.custom-alert {
+  border: none !important;
+  border-radius: 12px !important;
+  font-weight: 500;
+}
+
+/* Mobile Adjustments */
+@media (max-width: 768px) {
+  .send-page {
+    padding-bottom: 100px; /* Space for your bottom nav */
+  }
+  .send-card {
+    border-radius: 20px !important;
+  }
+}

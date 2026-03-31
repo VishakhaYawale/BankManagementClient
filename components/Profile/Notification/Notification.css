@@ -1,0 +1,61 @@
+
+.notification-menu {
+  width: 320px;
+  border-radius: 12px !important;
+  padding: 0;
+  margin-top: 15px !important;
+  animation: fadeIn 0.2s ease-out;
+}
+
+.notification-header {
+  padding: 15px 20px;
+  background: #f8fbff;
+  border-bottom: 1px solid #edf2f9;
+  border-radius: 12px 12px 0 0;
+}
+
+.notification-item {
+  padding: 12px 20px !important;
+  border-bottom: 1px solid #f1f4f8;
+  white-space: normal !important; 
+}
+
+.notification-item:hover {
+  background-color: #f8fbff !important;
+}
+
+.notif-icon-circle {
+  width: 35px;
+  height: 35px;
+  background: #eefdf3;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.notif-text {
+  font-size: 13.5px;
+  color: #334155;
+  line-height: 1.4;
+}
+
+.notif-time {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+
+.icon-btn-wrapper::after {
+  display: none !important;
+}
+
+.icon-btn-wrapper {
+  cursor: pointer;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

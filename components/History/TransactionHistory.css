@@ -1,0 +1,104 @@
+.history-page {
+  background-color: #f8fafc;
+  padding: 30px;
+  min-height: 100vh;
+}
+
+/* Summary Cards (Top Dashboard) */
+.summary-dashboard {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.summary-card {
+  flex: 1;
+  min-width: 240px;
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.03);
+}
+
+.summary-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  margin-right: 15px;
+}
+
+.summary-card.deposit .summary-icon { background: #e6fcf5; color: #0ca678; }
+.summary-card.sent .summary-icon { background: #eef4ff; color: #1a73e8; }
+
+.summary-details span { color: #64748b; font-size: 0.85rem; font-weight: 600; }
+.summary-details h3 { margin: 0; font-weight: 800; color: #1e293b; }
+
+/* Transaction History Cards */
+.history-card {
+  border: none !important;
+  border-radius: 18px !important;
+  background: white !important;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.02) !important;
+}
+
+.history-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.08) !important;
+}
+
+.type-indicator {
+  width: 45px;
+  height: 45px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.type-indicator.deposit { background: #e6fcf5; color: #0ca678; }
+.type-indicator.send { background: #fff0f0; color: #ff6b6b; }
+
+.transaction-user {
+  font-weight: 700;
+  color: #1e293b;
+  font-size: 1.05rem;
+}
+
+.amount-plus { color: #0ca678; }
+.amount-minus { color: #1e293b; }
+
+.status-badge {
+  font-size: 0.7rem !important;
+  font-weight: 600 !important;
+  padding: 5px 10px !important;
+}
+
+/* Pagination Custom Styles */
+.pagination-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pagination-wrapper button {
+  border-radius: 10px !important;
+  padding: 8px 25px;
+  font-weight: 600;
+}
+
+/* Mobile Tweaks */
+@media (max-width: 768px) {
+  .history-page { padding: 15px; padding-bottom: 100px; }
+  .summary-dashboard { gap: 10px; }
+  .summary-card { min-width: 200px; padding: 15px; }
+  .summary-details h3 { font-size: 1.2rem; }
+}

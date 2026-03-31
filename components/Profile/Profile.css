@@ -1,0 +1,89 @@
+:root {
+  --primary-blue: #1a73e8;
+  --bg-soft: #f8f9fa;
+}
+
+body {
+  background-color: var(--bg-soft);
+}
+
+.profile-wrapper {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Avatar Style */
+.avatar-circle {
+  width: 60px;
+  height: 60px;
+  background: var(--primary-blue);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 24px;
+  font-weight: bold;
+  box-shadow: 0 4px 12px rgba(26, 115, 232, 0.3);
+}
+
+/* Balance Card */
+.balance-card {
+  background: linear-gradient(135deg, #1a73e8 0%, #0d47a1 100%);
+  border-radius: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.balance-card::before {
+  content: "";
+  position: absolute;
+  top: -20%;
+  right: -10%;
+  width: 150px;
+  height: 150px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+}
+
+.balance-amount {
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+/* Settings List */
+.settings-card {
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.icon-box {
+  width: 40px;
+  height: 40px;
+  background: #eef4ff;
+  color: var(--primary-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+
+.list-group-item {
+  border-color: #f1f1f1 !important;
+  transition: all 0.2s ease;
+}
+
+.list-group-item:hover {
+  background-color: #f8fbff !important;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Custom Text colors */
+.text-white-10 {
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}

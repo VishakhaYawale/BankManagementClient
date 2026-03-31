@@ -1,0 +1,111 @@
+/* Modern Fintech / Banking UI */
+
+:root{
+--primary:#1a3c6d;
+--primary-hover:#142f55;
+--accent:#4f8cff;
+--bg:#f5f7fb;
+--card:#ffffff;
+--text:#1f2d3d;
+--border:#e3e8ef;
+}
+
+/* Page background */
+
+.register-container{
+min-height:100vh;
+background:var(--bg);
+display:flex;
+align-items:center;
+justify-content:center;
+padding:20px;
+}
+
+/* Card */
+
+.register-form{
+background:var(--card);
+padding:40px;
+border-radius:14px;
+box-shadow:0 20px 45px rgba(0,0,0,0.08);
+width:100%;
+transition:all .25s ease;
+}
+
+/* Heading */
+
+.register-form h2{
+font-weight:600;
+color:var(--text);
+margin-bottom:25px;
+letter-spacing:0.5px;
+}
+
+/* Labels */
+
+.register-form label{
+font-size:14px;
+font-weight:500;
+color:#4a5a6a;
+}
+
+/* Inputs */
+
+.register-form .form-control{
+border:1px solid var(--border);
+border-radius:8px;
+height:44px;
+padding:10px 12px;
+font-size:14px;
+transition:all .2s ease;
+}
+
+/* Input focus */
+
+.register-form .form-control:focus{
+border-color:var(--accent);
+box-shadow:0 0 0 3px rgba(79,140,255,0.15);
+}
+
+/* Register button */
+
+.register-form .btn-primary{
+background:var(--primary);
+border:none;
+height:45px;
+border-radius:8px;
+font-weight:500;
+letter-spacing:.3px;
+transition:all .2s ease;
+}
+
+.register-form .btn-primary:hover{
+background:var(--primary-hover);
+}
+
+/* OTP button */
+
+.register-form .btn-success{
+background:var(--accent);
+border:none;
+height:45px;
+border-radius:8px;
+font-weight:500;
+}
+
+.register-form .btn-success:hover
+
+/* Alerts */
+
+.alert{
+font-size:14px;
+border-radius:8px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+.register-form{
+padding:28px;
+}
+}

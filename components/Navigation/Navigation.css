@@ -1,0 +1,224 @@
+/* Navigation.css */
+.navbar {
+  width: 100%;
+  background: #ffffff;
+  border-bottom: 1px solid #f1f5f9;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: 75px;
+  display: flex;
+  align-items: center;
+}
+
+.navbar-wrapper {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 25px;
+  display: flex;
+  justify-content: space-between; /* Creates the space between left and right */
+  align-items: center;
+}
+
+/* LEFT SIDE STYLES */
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.logo-box {
+  background: #f8fafc;
+  padding: 6px;
+  border-radius: 10px;
+  display: flex;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.logo-box img {
+  height: 32px;
+  width: auto;
+}
+
+.brand-text {
+  font-size: 22px;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.5px;
+}
+
+.brand-text span {
+  color: #1a73e8;
+}
+
+.nav-links-group {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border-left: 2px solid #f1f5f9;
+  padding-left: 25px;
+}
+
+.nav-item-link {
+  text-decoration: none;
+  color: #64748b;
+  font-weight: 600;
+  font-size: 15px;
+  transition: 0.2s ease;
+}
+
+.nav-item-link:hover {
+  color: #1a73e8;
+}
+
+.nav-item-link.active {
+  color: #1a73e8;
+  position: relative;
+}
+
+/* RIGHT SIDE STYLES */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  color: #64748b;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 10px;
+  transition: 0.2s;
+  position: relative;
+}
+
+.icon-btn:hover {
+  background: #f1f5f9;
+  color: #1a73e8;
+}
+
+.dot-indicator {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 9px;
+  height: 9px;
+  background: #ef4444;
+  border-radius: 50%;
+  border: 2px solid #fff;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.user-text {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+}
+
+.user-label {
+  font-size: 10px;
+  color: #94a3b8;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.user-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.avatar-circle {
+  width: 20px;
+  height: 20px;
+  background: linear-gradient(135deg, #1a73e8, #0c4a6e);
+  color: white;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  transition: transform 0.2s;
+}
+
+.avatar-circle:hover {
+  transform: scale(1.05);
+}
+
+.v-divider {
+  width: 1px;
+  height: 30px;
+  background: #e2e8f0;
+}
+
+.logout-pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fff1f2;
+  border: none;
+  color: #e11d48;
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.logout-pill:hover {
+  background: #ffe4e6;
+  transform: translateY(-1px);
+}
+
+/* MOBILE FIX */
+@media (max-width: 768px) {
+  .nav-links-group, .user-text, .v-divider {
+    display: none;
+  }
+}
+
+/* Hide the default Bootstrap dropdown arrow */
+.icon-btn-wrapper::after {
+    display: none !important;
+}
+
+/* Ensure the notification menu doesn't push the navbar height */
+.notification-menu {
+    width: 320px;
+    margin-top: 15px !important;
+    border-radius: 12px !important;
+}
+
+.icon-btn-wrapper {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+/* Make sure the red dot is positioned correctly inside the dropdown toggle */
+.dot-indicator {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    width: 8px;
+    height: 8px;
+    background-color: #ff4d4d;
+    border-radius: 50%;
+    border: 2px solid white;
+}

@@ -1,0 +1,142 @@
+/* Page Background & Layout */
+.deposit-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 80px);
+  background-color: #f8fafc;
+  padding: 20px;
+}
+
+/* Card Styling */
+.deposit-card {
+  width: 100%;
+  max-width: 480px;
+  border: none !important;
+  border-radius: 24px !important;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05) !important;
+  background: #ffffff;
+  animation: fadeInDown 0.5s ease-out;
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Header & Icon */
+.deposit-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.icon-circle-deposit {
+  width: 70px;
+  height: 70px;
+  background: #e6fcf5; /* Light emerald for deposit */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+}
+
+.deposit-icon {
+  font-size: 28px;
+  color: #0ca678; /* Emerald green for positive action */
+}
+
+.deposit-header h3 {
+  font-weight: 800;
+  color: #1e293b;
+  letter-spacing: -0.5px;
+}
+
+.deposit-header p {
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+/* Form Styling */
+.custom-label {
+  font-weight: 600;
+  color: #475569;
+  font-size: 0.85rem;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-icon {
+  position: absolute;
+  left: 16px;
+  color: #94a3b8;
+  font-size: 1.1rem;
+  z-index: 5;
+}
+
+.amount-symbol {
+  font-weight: bold;
+  color: #1e293b;
+}
+
+.custom-input {
+  padding: 12px 16px 12px 45px !important;
+  border-radius: 12px !important;
+  border: 2px solid #f1f5f9 !important;
+  background-color: #f8fafc !important;
+  font-weight: 500 !important;
+  height: 50px !important;
+  transition: all 0.3s ease !important;
+}
+
+.custom-input:focus {
+  background-color: #ffffff !important;
+  border-color: #1a73e8 !important;
+  box-shadow: 0 0 0 4px rgba(26, 115, 232, 0.1) !important;
+  outline: none;
+}
+
+/* Button Styling */
+.deposit-btn {
+  width: 100%;
+  padding: 14px !important;
+  font-size: 1rem !important;
+  font-weight: 700 !important;
+  border: none !important;
+  border-radius: 14px !important;
+  background: linear-gradient(135deg, #1a73e8 0%, #0d47a1 100%) !important;
+  box-shadow: 0 10px 20px rgba(26, 115, 232, 0.2) !important;
+  margin-top: 10px;
+  transition: all 0.3s ease !important;
+}
+
+.deposit-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 25px rgba(26, 115, 232, 0.3) !important;
+}
+
+.custom-alert {
+  border: none !important;
+  border-radius: 12px !important;
+  font-weight: 500;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .deposit-page {
+    padding-bottom: 100px; /* Space for mobile nav bar */
+    align-items: flex-start;
+  }
+  
+  .deposit-card {
+    border-radius: 20px !important;
+    margin-top: 20px;
+  }
+}

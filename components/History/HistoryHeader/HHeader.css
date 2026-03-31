@@ -1,0 +1,58 @@
+.main-header {
+    font-family: Arial, sans-serif;
+    width: 90%;
+    margin: auto;
+}
+
+.transaction-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.transaction-item h6 {
+    font-weight: 600;
+    color: #333;
+}
+
+.indicator {
+    width: 10px;
+    height: 10px;
+    border-radius: 2px;
+}
+
+.icon {
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.icon:hover {
+    background-color: #e2e6ea;
+}
+
+.filter-dropdown {
+    position: absolute;
+    top: 50px;
+    right: 0;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    z-index: 1000;
+}
+
+.filter-dropdown button {
+    background: none;
+    border: none;
+    padding: 8px 12px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.filter-dropdown button:hover {
+    background: #f1f1f1;
+}

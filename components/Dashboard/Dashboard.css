@@ -1,0 +1,178 @@
+/*.balance-card{
+  background: linear-gradient(135deg,#1a3c6d,#3c7be0);
+  border:none;
+  border-radius:15px;
+}
+
+.balance-amount{
+  font-weight:700;
+}
+
+.action-btn{
+  width:100%;
+  border-radius:10px;
+  font-weight:500;
+}
+
+.transaction-item{
+  border-radius:10px;
+  transition:0.2s;
+}
+
+.transaction-item:hover{
+  transform:scale(1.02);
+  cursor:pointer;
+}
+
+.transaction-icon{
+  width:40px;
+  height:40px;
+  border-radius:50%;
+  background:#f1f3f6;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:18px;
+}
+
+.dashboard-container{
+  padding:25px;
+}
+
+
+
+.balance-card{
+  background:linear-gradient(135deg,#1a3c6d,#3c7be0);
+  border:none;
+  border-radius:16px;
+}
+
+
+.action-btn{
+  width:100%;
+  border-radius:12px;
+  font-weight:600;
+  padding:12px;
+  border:none;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:6px;
+}
+
+.action-btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.balance-amount{
+  font-size:34px;
+  font-weight:700;
+}
+
+.action-btn{
+  width:100%;
+  font-weight:600;
+  border-radius:10px;
+}
+
+.transaction-item{
+  border-radius:10px;
+  transition:0.2s;
+}
+
+.transaction-item:hover{
+  transform:translateY(-2px);
+  box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+
+*/
+
+/* Dashboard.css */
+:root {
+  --primary-blue: #1a3c6d;
+  --accent-blue: #3c7be0;
+  --success-bg: #e6fcf5;
+  --danger-bg: #fff5f5;
+}
+
+.dashboard-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Balance Card Glass-Effect */
+.balance-card {
+  background: linear-gradient(135deg, var(--primary-blue), var(--accent-blue));
+  border-radius: 24px !important;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.balance-card::after {
+  content: "";
+  position: absolute;
+  top: -20%;
+  right: -10%;
+  width: 200px;
+  height: 200px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  z-index: -1;
+}
+
+/* Modern Pill Buttons */
+.action-pill {
+  width: 100%;
+  padding: 12px 5px !important;
+  border-radius: 16px !important;
+  border: none !important;
+  background: rgba(255, 255, 255, 0.2) !important;
+  color: white !important;
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  transition: all 0.3s ease;
+}
+
+.action-pill:hover {
+  background: white !important;
+  color: var(--primary-blue) !important;
+  transform: translateY(-3px);
+}
+
+/* Transaction List Styling */
+.transaction-item {
+  border-radius: 18px !important;
+  transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.transaction-item:hover {
+  transform: scale(1.01);
+}
+
+.icon-circle {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+
+.bg-success-light { background-color: var(--success-bg); }
+.bg-danger-light { background-color: var(--danger-bg); }
+
+.status-text {
+  font-size: 0.65rem;
+  letter-spacing: 0.5px;
+}
+
+.status-text.success { color: #0ca678; }
+.status-text.waiting { color: #f59f00; }
+.status-text.failed { color: #f03e3e; }
